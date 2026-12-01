@@ -1,0 +1,29 @@
+{
+  "experiment_name": "miit-mlops-practice-4-tretyakov",
+  "experiment_id": "1",
+  "best_run_id": "989490e8a5e243fd8aca0b2713873412",
+  "best_run_name": "rf-est-150-depth-6",
+  "model_family": "random_forest",
+  "dataset_id": "468064b8e1e3449382f39e13629df77c",
+  "dataset_sha256": "38860ba04ace4d402242340bcf40be4bd6f4ebde9144a3dc89dc12c20f7f8e60",
+  "model_uri": "runs:/989490e8a5e243fd8aca0b2713873412/model",
+  "accepts_dataframe_with_original_columns": true,
+  "predictions_match": true,
+  "signature_present": true,
+  "all_required_params_and_metrics_present": true,
+  "missing_params": [],
+  "missing_metrics": [],
+  "validation_metrics": {
+    "accuracy": 1.0,
+    "precision_weighted": 1.0,
+    "recall_weighted": 1.0,
+    "f1_weighted": 1.0,
+    "training_seconds": 0.06896270799916238
+  },
+  "test_metrics": {
+    "accuracy": 0.9444444444444444,
+    "precision_weighted": 0.949106449106449,
+    "recall_weighted": 0.9444444444444444,
+    "f1_weighted": 0.9435246235246235
+  }
+}
